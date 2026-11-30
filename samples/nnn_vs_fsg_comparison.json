@@ -1,0 +1,43 @@
+{
+  "rsf": 10000,
+  "termYears": 5,
+  "discountRatePct": 7.5,
+  "opExGrowthPct": 3.5,
+  "options": [
+    {
+      "id": "nnn_tower",
+      "name": "Building A — NNN Proposal",
+      "leaseType": "NNN",
+      "baseRentPsf": 32.0,
+      "annualEscalationPct": 3.0,
+      "freeRentMonths": 3,
+      "tiAllowancePsf": 35.0,
+      "initialOpExPsf": 14.0,
+      "opExCapPct": 5.0
+    },
+    {
+      "id": "fsg_plaza",
+      "name": "Building B — Full-Service Gross",
+      "leaseType": "Full-Service Gross",
+      "baseRentPsf": 47.5,
+      "annualEscalationPct": 2.75,
+      "freeRentMonths": 2,
+      "tiAllowancePsf": 25.0,
+      "initialOpExPsf": 14.5,
+      "baseYearStopPsf": 14.5,
+      "opExCapPct": 4.0
+    },
+    {
+      "id": "mod_gross",
+      "name": "Building C — Modified Gross",
+      "leaseType": "Modified Gross",
+      "baseRentPsf": 44.0,
+      "annualEscalationPct": 3.0,
+      "freeRentMonths": 4,
+      "tiAllowancePsf": 30.0,
+      "initialOpExPsf": 13.0,
+      "baseYearStopPsf": 11.0,
+      "opExCapPct": 4.0
+    }
+  ]
+}

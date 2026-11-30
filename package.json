@@ -1,0 +1,38 @@
+{
+  "name": "cre-cam-reconciler-cli",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI & library for Commercial Real Estate CAM reconciliation (95% occupancy gross-up on variable expenses, controllable vs non-controllable caps, base-year stops, tenant true-up), prorated rent (4 institutional methods), and NNN vs Gross effective rent NPV comparison.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "cre-cam": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "commercial-real-estate",
+    "cre",
+    "cam-reconciliation",
+    "gross-up",
+    "nnn-lease",
+    "prorated-rent",
+    "effective-rent",
+    "npv",
+    "nodejs",
+    "cli"
+  ],
+  "author": "hanzili",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://camlease.hanzilla.co",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hanzili/cre-cam-reconciler-cli.git"
+  }
+}

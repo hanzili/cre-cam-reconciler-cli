@@ -1,0 +1,71 @@
+{
+  "propertyName": "Midtown Commerce Plaza",
+  "reconciliationYear": 2026,
+  "buildingTotalRsf": 100000,
+  "actualOccupancyPct": 80,
+  "grossUpEnabled": true,
+  "grossUpThresholdPct": 95,
+  "capType": "cumulative",
+  "controllableCapPct": 5,
+  "yearsSinceBase": 2,
+  "adminFeePct": 10,
+  "expenses": [
+    {
+      "name": "Janitorial & Day Porter",
+      "category": "Controllable",
+      "behavior": "Variable",
+      "actualAmount": 160000,
+      "priorYearAmount": 150000
+    },
+    {
+      "name": "Common Area Electricity & Water",
+      "category": "Non-Controllable",
+      "behavior": "Variable",
+      "actualAmount": 120000,
+      "priorYearAmount": 115000
+    },
+    {
+      "name": "Landscaping & HVAC Maintenance",
+      "category": "Controllable",
+      "behavior": "Fixed",
+      "actualAmount": 140000,
+      "priorYearAmount": 110000
+    },
+    {
+      "name": "Property Taxes & Commercial Insurance",
+      "category": "Non-Controllable",
+      "behavior": "Fixed",
+      "actualAmount": 380000,
+      "priorYearAmount": 360000
+    }
+  ],
+  "tenants": [
+    {
+      "name": "Apex Logistics LLC",
+      "suite": "Suite 200",
+      "leaseType": "NNN",
+      "rsf": 25000,
+      "monthsOccupied": 12,
+      "baseYearStopPsf": 0,
+      "monthlyEstimatedCamPaid": 17500
+    },
+    {
+      "name": "Harbor Legal LLP",
+      "suite": "Suite 500",
+      "leaseType": "Base Year",
+      "rsf": 15000,
+      "monthsOccupied": 12,
+      "baseYearStopPsf": 8.0,
+      "monthlyEstimatedCamPaid": 1400
+    },
+    {
+      "name": "Northstar Diagnostics",
+      "suite": "Suite 110",
+      "leaseType": "NNN",
+      "rsf": 10000,
+      "monthsOccupied": 6,
+      "baseYearStopPsf": 0,
+      "monthlyEstimatedCamPaid": 8200
+    }
+  ]
+}
